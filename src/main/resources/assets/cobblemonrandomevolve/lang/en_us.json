@@ -1,0 +1,13 @@
+{
+  "itemGroup.cobblemonrandomevolve": "Example Mod Tab",
+  "block.cobblemonrandomevolve.example_block": "Example Block",
+  "item.cobblemonrandomevolve.example_item": "Example Item",
+
+  "cobblemonrandomevolve.configuration.title": "CobblemonRandomEvolve Configs",
+  "cobblemonrandomevolve.configuration.section.cobblemonrandomevolve.common.toml": "CobblemonRandomEvolve Configs",
+  "cobblemonrandomevolve.configuration.section.cobblemonrandomevolve.common.toml.title": "CobblemonRandomEvolve Configs",
+  "cobblemonrandomevolve.configuration.items": "Item List",
+  "cobblemonrandomevolve.configuration.logDirtBlock": "Log Dirt Block",
+  "cobblemonrandomevolve.configuration.magicNumberIntroduction": "Magic Number Text",
+  "cobblemonrandomevolve.configuration.magicNumber": "Magic Number"
+}
